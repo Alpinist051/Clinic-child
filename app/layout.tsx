@@ -42,8 +42,8 @@ export const metadata: Metadata = {
 	title: "Your Beauty Care Haven",
 	description:
 		"Discover the latest beauty tips, products, and advice for a radiant and confident you.",
-	creator: "Ahsan Ullah",
-	authors: [{ name: "Ahsan Ullah" }],
+	creator: "Tomas Edison",
+	authors: [{ name: "Tomas Edison" }],
 	publisher: "AHTemplates",
 };
 

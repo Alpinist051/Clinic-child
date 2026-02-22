@@ -42,7 +42,7 @@ const MainFooter = () => {
 					<PrimaryButton
 						type="button"
 						title="Get Notifications"
-						onClickHandler={() => {}}
+						onClickHandler={() => { }}
 						className="  whitespace-nowrap  py-4"
 					/>
 				</div>
@@ -60,10 +60,10 @@ const MainFooter = () => {
 					Built by{" "}
 					<Link
 						href={
-							"https://github.com/Ahsan-Ullah1871"
+							"https://github.com/Alpinist051/Clinic-child"
 						}
 					>
-						Ahsan Ullah
+						Tomas Edison
 					</Link>
 				</p>
 
@@ -79,7 +79,7 @@ const MainFooter = () => {
 					<Link
 						className=" text-sm font-normal text-white  text-opacity-75"
 						href={
-							"https://github.com/Ahsan-Ullah1871"
+							"https://github.com/Alpinist051/Clinic-child"
 						}
 					>
 						Terms of Use Privacy Policy Terms of

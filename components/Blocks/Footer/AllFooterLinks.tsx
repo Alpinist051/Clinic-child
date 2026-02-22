@@ -16,14 +16,14 @@ const AllFooterLinks = () => {
 			{/* First column */}
 			<div className=" order-last md:order-1 flex flex-col gap-4">
 				<Link
-					href={"mailto:ahsanullahsunsbd@gmail.com"}
+					href={""}
 					type="email"
 					className=" text-white text-opacity-80  text-base md:text-lg "
 				>
 					Sent me a mail for contact
 				</Link>
 				<Link
-					href={"phone:ahsanullahsunsbd@gmail.com"}
+					href={""}
 					type="email"
 					className=" text-white text-opacity-60  text-base md:text-lg "
 				>

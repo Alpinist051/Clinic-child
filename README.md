@@ -8,8 +8,6 @@ appointments, and connect with beauty professionals. Salon owners and
 administrators can efficiently manage services, schedules, and user interactions
 through the dashboard.
 
-## Preview website : https://salon-shop-blond.vercel.app/
-
 ## Table of Contents
 
 1. [Features](#features)
